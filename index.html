@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABDUL AZIZ BIDI MERCHANT - Bidi no 16 known for Best Quality, Best Price</title>
+    <meta name="google-site-verification" content="yzhpPj0gWOGKZ2-GXL3_MMnqJXNwPrs2NrpVhcEp1Vc" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #222
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #111;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        nav h2 {
+            color: #ff9800
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px
+        }
+
+        nav a:hover {
+            color: #ff9800
+        }
+
+        /* SOCIAL MENU DROPDOWN */
+        .social-menu {
+            display: none;
+            position: fixed;
+            top: 62px;
+            right: 40px;
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            min-width: 190px;
+        }
+
+        .social-menu.open {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .social-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .social-menu a:hover {
+            background: #222;
+            color: #ff9800;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('abdul-aziz-bidi-merchant.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #ddd;
+            margin-bottom: 25px
+        }
+
+        .hero button {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            font-size: 17px;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background: #e68900
+        }
+
+        /* SERVICES */
+        .section {
+            padding: 50px 20px;
+            text-align: center
+        }
+
+        .section h2 {
+            font-size: 30px;
+            margin-bottom: 30px
+        }
+
+        .boxes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap
+        }
+
+        .box {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .box h3 {
+            margin: 12px 0;
+            color: #ff9800
+        }
+
+        .box p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5
+        }
+
+        /* ABOUT + CONTACT */
+        .about {
+            background: white;
+            padding: 50px 20px;
+            text-align: center
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: 15px auto;
+            color: #555;
+            line-height: 1.6
+        }
+
+        .contact {
+            background: #111;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .contact input {
+            padding: 12px;
+            width: 260px;
+            border: none;
+            border-radius: 20px;
+            margin: 5px;
+            outline: none;
+        }
+
+        .contact button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            background: #ff9800;
+            color: white;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #000;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>ABDUL AZIZ BIDI MERCHANT <span style="color:white">.ONLINE STORE</span></h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#" id="contactBtn" onclick="toggleSocialMenu(event)">Contact</a>
+        </div>
+    </nav>
+
+    <div id="socialMenu" class="social-menu">
+        <a href="https://wa.me/+917307290250" target="_blank">💬 WhatsApp</a>
+        <a href="https://instagram.com/rehan_ali_09_9" target="_blank">📸 Instagram</a>
+        <a href="https://facebook.com/yourpage" target="_blank">👍 Facebook</a>
+        <a href="https://youtube.com/@yourchannel" target="_blank">▶️ YouTube</a>
+    </div>
+
+    <div class="hero">
+        <h1>Best Quality, Best Price</h1>
+        <p>Hum dete hai Trusted Bidi aur Fast Delivery - All Over Gorakhpur me No.1 Choice</p>
+        <button onclick="alert('Thank you! Hum aap se jald contact karenge')">Shop Now</button>
+    </div>
+
+    <div class="section">
+        <h2>Our Services</h2>
+        <div class="boxes">
+            <div class="box">
+                <h3>🛍️ Best Products</h3>
+                <p> antim kas tak majedar umda tobbacoo se tyaar.</p>
+            </div>
+            <div class="box">
+                <h3>🚚 Fast Delivery</h3>
+                <p>All over Gorakhpur me same-day delivery. Bahar ke orders 2-3 din me pahunch jate hai.</p>
+            </div>
+            <div class="box">
+                <h3>💬 24/7 Support</h3>
+                <p>Koi bhi problem ho to WhatsApp par turant reply. Customer khush to hum khush.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about">
+        <h2>About Our Business</h2>
+        <p>Humara maqsad simple hai - Achi cheez, Sahi daam par. Hum 1000+ khush customers ko serve kar chuke hai. Aap
+            ek baar try karo, baar baar aaoge.</p>
+    </div>
+
+    <div class="contact">
+        <h2>Order Karne Ke Liye Contact Karo</h2><br>
+        <input type="text" id="customerName" name="name" placeholder="Apna Naam Likho">
+        <input type="tel" id="customerPhone" name="phone" placeholder="WhatsApp Number">
+        <input type="text" id="customerAddress" name="address" placeholder="Apna Address Likho"><br><br>
+        <button type="button" onclick="sendOrderToEmail()">Send Order</button>
+        <p id="orderStatus" style="margin-top:12px;color:#ff9800;"></p>
+    </div>
+
+    <footer>© 2026 ABDUL AZIZ BIDI MECHANT. ONLINE STORE | Made in Gorakhpur, UP India</footer>
+
+    <script>
+        function toggleSocialMenu(event) {
+            event.preventDefault();
+            const menu = document.getElementById('socialMenu');
+            menu.classList.toggle('open');
+        }
+
+        document.addEventListener('click', function (event) {
+            const menu = document.getElementById('socialMenu');
+            const btn = document.getElementById('contactBtn');
+            if (!menu.contains(event.target) && event.target !== btn) {
+                menu.classList.remove('open');
+            }
+        });
+
+        async function sendOrderToEmail() {
+            const endpoint = "https://formspree.io/f/xnpvnzwy";
+            const name = document.getElementById("customerName").value.trim();
+            const phone = document.getElementById("customerPhone").value.trim();
+            const address = document.getElementById("customerAddress").value.trim();
+            const statusEl = document.getElementById("orderStatus");
+
+            if (!name || !phone || !address) {
+                statusEl.textContent = "Kripya apna naam, WhatsApp number aur address teeno likho.";
+                return;
+            }
+
+            statusEl.textContent = "jald hi apse contact kiya jaye ga ...";
+
+            try {
+                const response = await fetch(endpoint, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify({
+                        name: name,
+                        phone: phone,
+                        address: address,
+                        store: "ABDUL AZIZ BIDI MERCHANT.ONLINE STORE"
+                    })
+                });
+
+                if (response.ok) {
+                    statusEl.textContent = "Order email par bhej diya gaya hai! Hum jald contact karenge.";
+                    document.getElementById("customerName").value = "";
+                    document.getElementById("customerPhone").value = "";
+                    document.getElementById("customerAddress").value = "";
+                } else {
+                    statusEl.textContent = "Order bhejne mein dikkat aayi. Kripya dubara try karein.";
+                }
+            } catch (error) {
+                statusEl.textContent = "Network error aaya. Kripya internet check karke dubara try karein.";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
